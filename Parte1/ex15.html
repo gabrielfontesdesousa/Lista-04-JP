@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Escolar</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Nota do aluno">
+        <button onclick="verificarNota()">Verificar situação</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function verificarNota() {
+            var nota = Number(input1.value)
+            resultado.innerHTML = ""
+
+            if (nota >= 7) {
+                resultado.innerHTML = "Aprovado"
+            } else if (nota >= 5) {
+                resultado.innerHTML = "Recuperação"
+            } else {
+                resultado.innerHTML = "Reprovado"
+            }
+        }
+    </script>
+
+    <!--
+     15. Análise da média de notas
+
+Crie um programa o qual:
+
+a) Solicite 2 notas de um aluno
+
+b) Ao clicar em "Verificar situação", calcule sua média e...
+
+c) Caso a média seja a partir de 6, exiba um alert com "Parabéns, aprovado!"
+
+d) Caso a média seja menor que 6, exiba um alert com "Tente outra vez..."  
+    -->
+</body>
+</html>

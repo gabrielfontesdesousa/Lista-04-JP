@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altura e Esportes</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Digite sua altura (m)">
+        <button onclick="analisarEstatura()">Analisar Estatura</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function analisarEstatura(){
+            var altura = Number(input1.value)
+            if(altura <= 1.65){
+                resultado.innerHTML = "Você pode ser piloto de corrida"
+            } else if(altura <= 1.80){
+                resultado.innerHTML = "Você pode ser jogador de futebol"
+            } else {
+                resultado.innerHTML = "Você pode ser jogador de vôlei ou basquete"
+            }
+        }
+    </script>
+
+    <!--
+   2. ELSE IF
+1. Altura e Esportes: Descubra Sua Vantagem Competitiva
+Crie um programa no qual um profissional de educação física possa determinar de forma mais rápida quais esportes uma pessoa tem uma boa altura para praticar.
+
+a) Solicite a altura do usuário;
+
+b) Ao clicar em "Analisar Estatura", deve aparecer abaixo uma dessas frases:
+
+   "Você pode ser piloto de corrida" (altura até 1.65)
+
+   "Você pode ser jogador de futebol" (altura +1.65 até 1.80) 
+
+   "Você pode ser jogador de vôlei ou basquete" (altura + 1.80)
+    -->
+</body>
+</html>

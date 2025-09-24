@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humor do Usuário</title>
+</head>
+<body>
+    <div>
+        <input type="text" id="input1" placeholder="Como você está?">
+        <button onclick="mostrarHumor()">Mostrar Humor</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function mostrarHumor(){
+            var humor = input1.value
+            if(humor === "Feliz"){
+                resultado.innerHTML = "😊"
+            } else if(humor === "Triste"){
+                resultado.innerHTML = "😢"
+            } else if(humor === "Bravo"){
+                resultado.innerHTML = "😡"
+            } else if(humor === "Surpreso"){
+                resultado.innerHTML = "😲"
+            } else if(humor === "Cansado"){
+                resultado.innerHTML = "😴"
+            } else {
+                resultado.innerHTML = "Humor não reconhecido"
+            }
+        }
+    </script>
+
+    <!--
+12. Representação do humor do usuário
+
+Crie um programa que ajude a exibir uma imagem representando o humor do usuário, conforme a escolha feita.
+
+a) Solicite ao usuário que selecione como ele está se sentindo hoje (Opções: "Feliz", "Triste", "Bravo", "Surpreso", "Cansado").
+b) Ao clicar no botão "Mostrar Humor", exiba uma imagem correspondente abaixo do botão:
+
+"Feliz" → Exibir imagem de um emoji sorridente 😊
+"Triste" → Exibir imagem de um emoji chorando 😢
+"Bravo" → Exibir imagem de um emoji irritado 😡
+"Surpreso" → Exibir imagem de um emoji surpreso 😲
+"Cansado" → Exibir imagem de um emoji sonolento 😴    -->
+</body>
+</html>

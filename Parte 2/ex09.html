@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Peso (kg)">
+        <input type="number" id="input2" placeholder="Altura (m)">
+        <button onclick="calcularIMC()">Calcular IMC</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function calcularIMC(){
+            var peso = Number(input1.value)
+            var altura = Number(input2.value)
+            var imc = peso / (altura*altura)
+
+            if(imc < 18.5){
+                resultado.innerHTML = "Abaixo do peso"
+            } else if(imc <= 24.9){
+                resultado.innerHTML = "Peso normal"
+            } else if(imc <= 29.9){
+                resultado.innerHTML = "Acima do peso"
+            } else {
+                resultado.innerHTML = "Cuidado, risco de obesidade"
+            }
+        }
+    </script>
+
+    <!--
+9. Índice de Massa Corporal (IMC)
+Crie um programa que:
+
+a) Solicite o peso (kg) e a altura (m) do usuário.
+b) Calcule o IMC usando a fórmula:
+
+Dica: O IMC deve ser calculado com base no peso dividido pela altura ao quadrado.
+
+c) Ao clicar em "Calcular IMC", exiba a classificação correspondente:
+
+Abaixo do peso (IMC < 18.5)
+Peso normal (IMC entre 18.5 e 24.9)
+Acima do peso (IMC entre 25 e 29.9)
+Cuidado, risco de obesidade (IMC acima de 29.9)    -->
+</body>
+</html>

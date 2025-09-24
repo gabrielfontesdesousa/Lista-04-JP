@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preço do Ingresso</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Idade do cliente">
+        <button onclick="calcularIngresso()">Calcular ingresso</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function calcularIngresso() {
+            var idade = Number(input1.value)
+            var preco = 30
+
+            if (idade < 12) {
+                preco = 15
+            } else if (idade > 60) {
+                preco = 20
+            }
+
+            resultado.innerHTML = "Valor do ingresso: R$" + preco.toFixed(2)
+        }
+    </script>
+
+    <!--
+       17. Par ou Impar
+
+Crie um programa no qual receba um número e quando o usuário clicar no botão “Analisar” emita uma das mensagens abaixo:
+
+Se o número for par, emitir na cor vermelha com fundo amarelo “Esse número é PAR”
+
+Se o número for impar, emitir cor azul e em negrito “Esse número é impar”
+    -->
+</body>
+</html>

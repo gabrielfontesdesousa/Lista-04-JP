@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rola a Pizza - Parte 2</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Valor da pizza">
+        <input type="number" id="input2" placeholder="Qtd de amigos">
+        <button onclick="calcularPizza()">Rola a pizza?</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function calcularPizza() {
+            var valorPizza = Number(input1.value)
+            var qtdAmigos = Number(input2.value)
+            var valorPorAmigo = valorPizza / qtdAmigos
+
+            resultado.innerHTML = "Cada amigo vai pagar R$" + valorPorAmigo.toFixed(2) + " pela pizza."
+
+            if (valorPorAmigo > 20) {
+                resultado.innerHTML += "<br><b><i><span style='color:red'>Deu ruim! Pizza muito cara!</span></i></b>"
+            }
+        }
+    </script>
+
+    <!--
+
+5. Rola a pizza - parte-2
+
+Refaça a questão anterior de tal forma que a frase do item d) apareça na cor de letra vermelha com itálico e negrito.
+    -->
+</body>
+</html>

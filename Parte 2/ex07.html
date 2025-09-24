@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de Calorias</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Pães franceses por dia">
+        <input type="number" id="input2" placeholder="Pacotes de bolacha por dia">
+        <input type="number" id="input3" placeholder="Copos de achocolatado por dia">
+        <button onclick="verificarCalorias()">Verificar calorias</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function verificarCalorias(){
+            var paes = Number(input1.value)
+            var bolachas = Number(input2.value)
+            var achocolatado = Number(input3.value)
+
+            var total = paes*50 + bolachas*80 + achocolatado*70
+
+            if(total < 200){
+                resultado.innerHTML = "Parabéns, vai ficar em forma!"
+            } else if(total <= 400){
+                resultado.innerHTML = "Cuidado, vai ficar menos saudável !"
+            } else {
+                resultado.innerHTML = "Alerta crítico de saúde !!!"
+            }
+        }
+    </script>
+
+    <!--
+7. Consumo de Calorias: Sua Dieta Está Saudável?
+Uma nutricionista precisa ajudar seus pacientes em com suas dietas. Ajude-a criando um programa o qual:
+
+a) Pergunte quantos pães franceses o usuário tem comido por dia;
+
+b) Pergunte quantos pacotes de bolacha recheada o usuário tem comido por dia;
+
+c) Pergunte quantos copos de achocolatado o usuário tem tomado por dia;
+
+d) Ao clicar em "Verificar calorias", calcule quantas calorias o usuário tem consumido com base nas 3 informações. Considere que um pão francês tem 50 calorias, um pacote de bolacha, 80 e um copo de achocolatado, 70.
+
+e) Após fazer o cálculo, exiba uma dessas frases, abaixo do botão:
+
+   "Parabéns, vai ficar em forma!", caso as calorias sejam menores do que 200.
+
+   "Cuidado, vai ficar menos saudável !" caso as calorias sejam entre 200 e 400.
+
+   "Alerta crítico de saúde !!!", caso as calorias sejam mais de 400.     -->
+</body>
+</html>

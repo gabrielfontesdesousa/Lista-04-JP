@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheque Especial</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Saldo da conta">
+        <input type="number" id="input2" placeholder="Valor do débito">
+        <button onclick="analisarConta()">Analisar conta</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function analisarConta() {
+            var saldo = Number(input1.value)
+            var debito = Number(input2.value)
+            var saldoAtual = saldo - debito
+
+            resultado.innerHTML = "O saldo atual da conta corrente é " + saldoAtual.toFixed(2)
+
+            if (saldoAtual < 0) {
+                resultado.innerHTML = "<b><span style='color:red'>" + resultado.innerHTML + "</span></b>"
+            }
+        }
+    </script>
+
+    <!--
+       8. Cheque especial 
+
+Criar um programa que auxilie o Banco XPTO a identificar quem entrou no cheque especial.
+
+a) Solicite o saldo da conta
+
+b) Solicite o valor do débito (ou seja, valor a tirar da conta)
+
+c) Ao clicar em "Analisar conta", calcule o novo saldo da conta e exiba a mensagem "O saldo atual da conta corrente é XX". Esta frase deverá estar em negrito e vermelho somente se o saldo for menor que zero.
+    -->
+</body>
+</html>

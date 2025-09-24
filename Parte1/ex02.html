@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Refrigerante</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Latinhas por dia">
+        <button onclick="calcularRefris()">Quantos refris?</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function calcularRefris() {
+            var latinhas = Number(input1.value)
+            var total = latinhas * 365
+
+            resultado.innerHTML = "Você consome " + total + " latinhas por ano."
+
+            if (total >= 500) {
+                resultado.innerHTML += "<br>Cuidado com a diabetes!"
+            }
+        }
+    </script>
+
+    <!--
+       2. Controle de Refrigerante
+
+ Joka bebe com certa frequência e quer saber quanto consome de refrigerante em 1 ano. Para ajudá-lo a saber essa informação, crie um programa o qual:
+
+a) Pergunte quantas latinhas de refrigerante toma por dia
+
+b) Ao clicar num botão "Quantos refris?", calcule a quantidade de refrigerante que ele consome em 1 ano, considerando que 1 ano possui 365 dias
+
+c) Exiba na página a quantidade de latinhas que ele consome por ano
+
+d) Somente caso a quantidade seja a partir de 500, exiba também a frase: "Cuidado com a diabetes!"  
+    -->
+</body>
+</html>

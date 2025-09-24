@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umidade do Ar</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Umidade (%)">
+        <button onclick="verificarUmidade()">Verificar umidade</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function verificarUmidade(){
+            var umidade = Number(input1.value)
+
+            if(umidade < 0 || umidade > 100){
+                alert("Erro: valor inválido!")
+            } else if(umidade < 12){
+                resultado.innerHTML = "Estado de Emergencia"
+            } else if(umidade <= 20){
+                resultado.innerHTML = "Estado de alerta"
+            } else if(umidade <= 30){
+                resultado.innerHTML = "Estado de atenção"
+            } else {
+                resultado.innerHTML = "Nenhum risco"
+            }
+        }
+    </script>
+
+    <!--
+11. Controle da umidade do ar
+Crie um programa que enviará um alerta de acordo com a umidade do ambiente, buscando evitar problemas respiratórios devido à falta de umidade relativa do ar.
+
+a) Pergunte a umidade atual do ambiente.
+b) Ao clicar em "Verificar umidade":
+
+    b1) Valide se o valor informado está entre 0 e 100% e exiba um alerta de erro caso esteja fora desse intervalo.
+
+    b2) Caso o valor informado esteja dentro do intervalo, exiba a mensagem adequada:
+
+"Estado de Emergencia" (abaixo de 12%)
+"Estado de alerta" (entre 12% e 20%)
+"Estado de atenção" (acima de 20% até 30%)
+"Nenhum risco" (acima de 30%)    -->
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolher Pokémon</title>
+</head>
+<body>
+    <div>
+        <input type="text" id="input1" placeholder="Qual Pokémon?">
+        <button onclick="escolherPokemon()">Escolher Pokémon</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function escolherPokemon(){
+            var pokemon = input1.value
+            if(pokemon === "Bulbasaur"){
+                resultado.innerHTML = "Imagem do Bulbasaur"
+            } else if(pokemon === "Charmander"){
+                resultado.innerHTML = "Imagem do Charmander"
+            } else if(pokemon === "Squirtle"){
+                resultado.innerHTML = "Imagem do Squirtle"
+            } else {
+                resultado.innerHTML = "Pokémon não reconhecido."
+            }
+        }
+    </script>
+
+    <!--
+13. Imagem do Pokémon selecionado
+Crie um programa que ajude o usuário a escolher um Pokémon inicial e exiba a imagem correspondente.
+
+a) Pergunte ao usuário qual Pokémon inicial ele escolheria entre Bulbasaur, Charmander ou Squirtle.
+b) Ao clicar no botão "Escolher Pokémon", exiba a imagem do Pokémon escolhido abaixo do botão:
+
+Bulbasaur → Exibir imagem do Bulbasaur
+Charmander → Exibir imagem do Charmander
+Squirtle → Exibir imagem do Squirtle
+Se o usuário inserir um nome inválido, exibir uma mensagem "Pokémon não reconhecido."
+        -->
+</body>
+</html>

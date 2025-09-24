@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1">
+        <button onclick="irFesta()">Ir pra festa</button>
+    </div>
+    <script>
+        function irFesta(){
+            var idade = Number(input1.value)
+            if (idade < 18) {
+                alert("Peça permisão pro responsável")
+                alert("Partiu festa!")
+            }
+            else {
+                alert("Partiu festa!")
+            }
+        }
+    </script>
+
+    <!--
+        1. IF / ELSE
+
+
+1. Permissão para festa
+
+Crie um programa que:
+
+a) Pergunte ao usuário sua idade.
+
+b) Ao clicar num botão "Ir pra festa":
+
+   b1) Caso a idade seja menor que 18, deve aparecer um alert com a frase "Pedir permissão pro responsável"
+
+   b2) Sempre vai aparecer um alert com a palavra "#partiuFesta" ao final
+
+OBS: caso tenha 18 anos ou mais, deve exibir somente a segunda mensagem.
+    -->
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo do IMC</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Peso (kg)">
+        <input type="number" id="input2" placeholder="Altura (m)">
+        <button onclick="calcularIMC()">Calcular IMC</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function calcularIMC() {
+            var peso = Number(input1.value)
+            var altura = Number(input2.value)
+            var imc = peso / (altura * altura)
+
+            resultado.innerHTML = "Seu IMC é " + imc.toFixed(2)
+
+            if (imc < 18.5) {
+                resultado.innerHTML += "<br>Abaixo do peso"
+            } else if (imc < 24.9) {
+                resultado.innerHTML += "<br>Peso normal"
+            } else if (imc < 29.9) {
+                resultado.innerHTML += "<br>Sobrepeso"
+            } else {
+                resultado.innerHTML += "<br>Obesidade"
+            }
+        }
+    </script>
+
+    <!--
+       16. Controle de peso no elevador - v2
+
+Crie um programa o qual:
+
+a) Solicite a quantidade de homens e mulheres num elevador
+
+b) Ao clicar num botão "Ligar elevador", calcule o peso total no elevador, considerando que um homem pesa em média 90kg e uma mulher 70kg
+
+c) Caso o peso seja até 500, exiba uma frase na cor verde abaixo do botão com a frase Elevador vai se mover, pois está com Xkg
+
+d) Caso o peso seja maior que 500, exiba uma frase na cor vermelha abaixo do botão com a frase Alguém precisa descer. Precisa perder Xkg para mover o elevador 
+    -->
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situação Financeira</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Saldo da conta">
+        <input type="number" id="input2" placeholder="Valor do débito">
+        <button onclick="analisarConta()">Analisar conta</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function analisarConta() {
+            var saldo = Number(input1.value)
+            var debito = Number(input2.value)
+            var saldoFinal = saldo - debito
+
+            resultado.innerHTML = "Saldo atual: R$" + saldoFinal.toFixed(2)
+
+            if (saldoFinal < 0) {
+                resultado.innerHTML += "<br><span style='color:red'>Conta está negativa</span>"
+            }
+        }
+    </script>
+
+    <!--
+       12. Análise CNH
+
+Criar um programa que auxilie uma Autoescola a identificar possíveis novos alunos.
+
+a) Solicite o nome e a idade de uma pessoa
+
+b) Ao clicar no botão "Avaliar aluno", se a pessoa tiver 18 anos ou mais emita a mensagem "NOME, vamos tirar a CNH?", mas caso contrário, emita a mensagem "NOME, vai jogar PlayStation!"
+
+    -->
+</body>
+</html>

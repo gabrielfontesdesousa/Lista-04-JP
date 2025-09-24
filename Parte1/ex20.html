@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Economia</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Meta de economia">
+        <input type="number" id="input2" placeholder="Valor guardado">
+        <button onclick="analisarEconomia()">Analisar economia</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function analisarEconomia() {
+            var meta = Number(input1.value)
+            var guardado = Number(input2.value)
+            var diferenca = guardado - meta
+
+            if (guardado >= meta) {
+                resultado.innerHTML = "Parabéns, meta alcançada!"
+                if (diferenca > 0) {
+                    resultado.innerHTML += "<br>Meta ultrapassada em " + diferenca
+                }
+            } else {
+                resultado.innerHTML = "Força! Ainda em busca da meta! Falta " + (-diferenca)
+            }
+        }
+    </script>
+
+    <!--
+     20. Análise de economia
+
+Crie um programa o qual:
+
+a) Pergunte ao usuário qual sua meta de economia
+
+b) Pergunte ao usuário quanto tem guardado
+
+c) Ao clicar em "Analisar economia"...
+
+d) Caso a meta tenha sido alcançada ou ultrapassada, exibir, abaixo do botão, a frase Parabéns, meta alcançada!. Caso a meta tenha sido ultrapassada, exibir também a frase Meta ultrapassada em X (onde X é a diferença entre a economia e a meta)
+
+e) Caso a meta ainda não tenha sido alcançada, exibir, abaixo do botão, a frase Força! Ainda em busca da meta! Falta X (onde X é a diferença entre a meta e a economia) 
+    -->
+</body>
+</html>

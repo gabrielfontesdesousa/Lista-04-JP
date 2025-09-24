@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Divisibilidade</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Número 1">
+        <input type="number" id="input2" placeholder="Número 2">
+        <button onclick="testarDivisibilidade()">Testar</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function testarDivisibilidade() {
+            var num1 = Number(input1.value)
+            var num2 = Number(input2.value)
+
+            if (num2 === 0) {
+                resultado.innerHTML = "Não é possível dividir por zero"
+                return
+            }
+
+            if (num1 % num2 === 0) {
+                resultado.innerHTML = "<img src='positivo.png' alt='positivo'>"
+            } else {
+                resultado.innerHTML = "<img src='negativo.png' alt='negativo'>"
+            }
+        }
+    </script>
+
+    <!--
+        18. Teste de divisibilidade
+
+Crie um programa no qual:
+
+a)      Receba dois números
+
+b)     Tenha o botão “Testar”, verifique se o primeiro número é divisível pelo segundo número. OBS. Um número é divisível por outro quando o resto da divisão entre eles é zero.
+
+c)      Se for divisível mostrar uma imagem com um “positivo”, caso contrário, mostrar uma imagem “negativo”.
+    -->
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Frequência</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Frequência (%)">
+        <button onclick="analisarFrequencia()">Analisar frequência</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function analisarFrequencia() {
+            var frequencia = Number(input1.value)
+
+            if (frequencia < 50) {
+                resultado.innerHTML = "<img src='turista.png' alt='Turista'>"
+            } else {
+                resultado.innerHTML = "<img src='estudioso.png' alt='Estudioso'>"
+            }
+        }
+    </script>
+
+    <!--
+       21. Análise de frequência do aluno
+
+Crie um programa o qual:
+
+a) Solicita a frequência do aluno
+
+b) Ao clicar em "Analisar frequência", deve aparecer, abaixo dele:
+
+    A imagem de um turista, caso a frequência for menor que 50 OU
+
+    A imagem de um aluno estudioso, caso a frequência for a partir de 50 
+    -->
+</body>
+</html>

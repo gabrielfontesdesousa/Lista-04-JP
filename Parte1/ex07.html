@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financiamento da Casa</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Renda familiar">
+        <input type="number" id="input2" placeholder="Valor da prestação">
+        <button onclick="verificarFinanciamento()">Verificar financiamento</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function verificarFinanciamento() {
+            var renda = Number(input1.value)
+            var prestacao = Number(input2.value)
+            var porcentagem = (prestacao / renda) * 100
+
+            resultado.innerHTML = "A prestação corresponde a " + porcentagem.toFixed(1) + "% da renda familiar."
+
+            if (porcentagem > 30) {
+                resultado.innerHTML += "<br><b><span style='color:red'>Será necessário complementar a renda familiar</span></b>"
+            }
+        }
+    </script>
+
+    <!--
+       7. Financiamento da Casa própria 
+
+Crie um programa que auxilie um banco a identificar quem tem renda o suficiente para fazer o financiamento da casa própria.
+
+a) Solicite o valor da renda familiar
+
+b) Solicite o valor da prestação
+
+c) Ao clicar em "Verificar financiamento", exiba na página a mensagem "A prestação corresponde a XX% da renda familiar" (divida a prestação pela renda e multiplique por 100)
+
+d) Se o valor calculado acima for maior que 30%, exiba também a mensagem abaixo em negrito e em vermelho:
+
+    "Será necessário complementar a renda familiar"
+
+    -->
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Peso Infantil</title>
+</head>
+<body>
+    <div>
+        <input type="number" id="input1" placeholder="Peso da criança (kg)">
+        <button onclick="avaliarPeso()">Avaliar Peso</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function avaliarPeso(){
+            var peso = Number(input1.value)
+            if(peso < 13.5){
+                resultado.innerHTML = "Abaixo do peso"
+            } else if(peso > 21.2){
+                resultado.innerHTML = "Acima do peso"
+            } else if(peso === 18.3){
+                resultado.innerHTML = "Peso perfeito"
+            } else {
+                resultado.innerHTML = "Peso na média"
+            }
+        }
+    </script>
+
+    <!--
+
+
+4. Avaliação de Peso Infantil: Está Dentro da Faixa Saudável?
+Uma nutróloga deseja um programa que ajude-a no processo de avaliação do peso de crianças de 5 anos.
+
+Seu programa, ao ler o peso da criança, deve exibir uma dessas frases:
+
+Abaixo do peso (se peso até 13.5kg)
+
+Acima do peso (se peso maior que 21.2kg)
+
+Peso na média (se peso maior que 13.5kg até 21.2kg)
+
+Peso perfeito (se o peso for exatamente 18.3kg) 
+    -->
+</body>
+</html>
